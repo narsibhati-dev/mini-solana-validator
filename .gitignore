@@ -1,0 +1,23 @@
+node_modules/
+dist/
+build/
+coverage/
+.cache/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.tsbuildinfo
+
+# Env and secrets
+.env
+.env.*
+*.secret
+*.key
+*.pem
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
